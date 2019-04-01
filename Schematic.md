@@ -1,1 +1,1 @@
-![](https://github.com/ttam184/Remote/blob/master/schematic%20remote.jpg)
+![](https://raw.githubusercontent.com/ttam184/Remote/master/schematic%20remote.jpg)
