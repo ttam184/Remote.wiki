@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/ttam184/Remote/master/schematic%20remote.jpg)
