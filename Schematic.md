@@ -1,1 +1,1 @@
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/eAmuEzY"><a href="//imgur.com/eAmuEzY"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![](https://github.com/ttam184/Remote/blob/master/schematic%20remote.jpg)
